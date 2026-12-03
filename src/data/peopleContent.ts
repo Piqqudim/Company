@@ -241,6 +241,20 @@ export const TEAM_MEMBERS: PersonRecord[] = [
       alt: 'Portrait of Taiwo Ibirogba, Backend Software Engineer',
     },
   },
+  {
+    id: 'chinaza-okpala',
+    name: 'Chinaza Okpala',
+    role: 'Technical Project/Product Manager',
+    department: 'Product',
+    departments: ['Product', 'Operations', 'Engineering'],
+    areaOfWork: 'Product & Project Management',
+    biography:
+      'A technical project and product manager with an Electronics and Computer Engineering background, skilled in project planning, stakeholder management, risk mitigation, budget tracking and predictive delivery. Also brings hands-on experience in JavaScript, Solidity, smart contract development in blockchain and Web3 technologies.',
+    image: {
+      url: '/assets/image/chinaza.jpeg',
+      alt: 'Portrait of Chinaza Okpala, Technical Project/Product Manager',
+    },
+  },
 ];
 
 /**
